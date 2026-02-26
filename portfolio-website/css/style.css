@@ -1,0 +1,44 @@
+.aline{
+    align-items: center;
+    background-color: #f0f4f8;
+}
+.hedar{
+    height: 500px;
+}
+.summary{
+    width: 80%;
+    padding-top: 40px;
+   
+}
+.gap{
+    gap:100px;
+    margin-top: 40px;
+    
+}
+.benar-aline{
+    align-items: center;
+}
+.peragiraP{
+    font: 500px;
+}
+.Featured{
+
+    margin: auto;
+}
+.Featured-heding{
+    
+}
+.Featured-card{
+    margin-top: 60px;
+   
+}
+.Call-to-action-hedar{
+    margin-top: 80px;
+}
+.navbar1{
+      position: sticky; /* important */
+  top: 0;           /* page top theke stick hobe */
+  z-index: 1000;    /* upore thakbe, content er niche porbe na */
+  
+  
+}
